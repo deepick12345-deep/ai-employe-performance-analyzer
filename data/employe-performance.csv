@@ -1,0 +1,6 @@
+employee_id,name,department,tasks_completed,tasks_assigned,attendance_pct,kpi_score,performance_rating
+E001,Arun Kumar,Engineering,28,30,96,91.5,High
+E002,Priya Nair,Sales,22,25,92,84.0,Good
+E003,Karthik R,HR,18,20,89,78.5,Average
+E004,Divya S,Engineering,15,25,82,64.0,Needs Improvement
+E005,Rahul M,Marketing,26,28,95,89.0,High
